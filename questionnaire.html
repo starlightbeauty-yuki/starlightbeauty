@@ -722,46 +722,46 @@
         <div class="step" id="step4">
             <div class="input-group">
                 <label class="question-title">🎁 揀返你嘅專屬優惠<span class="required">*</span></label>
-                <div class="question-hint">完成問卷即送！體驗券將於下次預約時以實體券形式發放，不限本人使用</div>
+                <div class="question-hint">完成問卷即送！有效期至 2027-03-31，電子券會 WhatsApp 直接發到你手機，不限本人使用</div>
                 <div class="offer-options" id="offerOptions">
                     <div class="offer-option" data-value="A">
                         <div class="offer-header">
                             <div class="radio-dot"></div>
-                            <span class="offer-label">A. 香薰人手面部護理一次</span>
-                            <span class="offer-price">$299</span>
+                            <span class="offer-label">A. 暖感頭面撥筋 20分鐘 體驗券</span>
+                            <span class="offer-price">$168</span>
                         </div>
                         <div class="offer-desc">
-                            75分鐘 · 適用於屯門／荔枝角店
+                            正價 $280 · 20分鐘 · 問卷限定 6 折 · 屯門／荔枝角店
                         </div>
                     </div>
                     <div class="offer-option" data-value="B">
                         <div class="offer-header">
                             <div class="radio-dot"></div>
-                            <span class="offer-label">B. 髗骶睡眠頭療一次</span>
-                            <span class="offer-price">$299</span>
+                            <span class="offer-label">B. 眼部撥筋 10分鐘（免費）</span>
+                            <span class="offer-price">免費</span>
                         </div>
                         <div class="offer-desc">
-                            60分鐘 · 適用於屯門／荔枝角店
+                            價值 $128 · 可併入面部／頭療時做，唔另佔預約時段 · 屯門／荔枝角店
                         </div>
                     </div>
                     <div class="offer-option" data-value="C">
                         <div class="offer-header">
                             <div class="radio-dot"></div>
-                            <span class="offer-label">C. 耳目舒爽SPA 采耳一次</span>
-                            <span class="offer-price">$160</span>
+                            <span class="offer-label">C. 面部撥筋 10分鐘 加購券</span>
+                            <span class="offer-price">+$48</span>
                         </div>
                         <div class="offer-desc">
-                            45分鐘 · 適用於屯門／荔枝角店
+                            原價 $98 · 做面部療程時加做，唔另佔預約時段 · 屯門／荔枝角店
                         </div>
                     </div>
-                    <div class="offer-option" data-value="DISCOUNT50">
+                    <div class="offer-option" data-value="REFERRAL">
                         <div class="offer-header">
                             <div class="radio-dot"></div>
-                            <span class="offer-label">D. $50 折扣券</span>
-                            <span class="offer-price">$50 OFF</span>
+                            <span class="offer-label">D. 推薦一位新朋友（雙方各免費一次）</span>
+                            <span class="offer-price">雙方免費</span>
                         </div>
                         <div class="offer-desc">
-                            下次預約任何正價療程使用
+                            ① 朋友得「眼部撥筋 10分鐘」免費券（<b>限首次光臨新客</b>）· ② 朋友完成療程後，<b>你嘅推薦人券 WhatsApp 直接發送畀你</b> · 各自預約，唔需要同步到店
                         </div>
                     </div>
                 </div>
@@ -781,7 +781,8 @@
             <div class="thank-you-message">
                 多謝你嘅寶貴意見！💖<br>
                 你嘅每一個建議都令我哋做得更好～<br><br>
-                作為感謝，以下係你揀嘅專屬優惠 👇
+                作為感謝，以下係你揀嘅專屬優惠 👇<br>
+                <span style="font-size:13px;">📲 電子券會稍後 WhatsApp 直接發到你手機，記得留意訊息呀～</span>
             </div>
 
             <div class="coupon-card">
@@ -917,24 +918,24 @@
     // ===== Offer Selection =====
     const offerDetails = {
         'A': {
-            title: 'A. 香薰人手面部護理一次',
-            detail: '超優惠價 $299（原價另議）<br>75分鐘 · 適用於屯門／荔枝角店',
-            expiry: '有效期至 2026-12-31 · 不限本人使用<br>體驗券將於下次預約時以實體券形式發放'
+            title: 'A. 暖感頭面撥筋 20分鐘 體驗券',
+            detail: '體驗價 $168（正價 $280 · 6 折）<br>20分鐘 · 適用於屯門／荔枝角店',
+            expiry: '有效期至 2027-03-31 · 不限本人使用<br>電子券將於問卷提交後 WhatsApp 直接發送到你手機（券號見上）'
         },
         'B': {
-            title: 'B. 髗骶睡眠頭療一次',
-            detail: '超優惠價 $299（原價另議）<br>60分鐘 · 適用於屯門／荔枝角店',
-            expiry: '有效期至 2026-12-31 · 不限本人使用<br>體驗券將於下次預約時以實體券形式發放'
+            title: 'B. 眼部撥筋 10分鐘（免費）',
+            detail: '免費（價值 $128）<br>可併入面部／頭療時做，唔另佔預約時段 · 屯門／荔枝角店',
+            expiry: '有效期至 2027-03-31 · 不限本人使用<br>電子券將於問卷提交後 WhatsApp 直接發送到你手機（券號見上）'
         },
         'C': {
-            title: 'C. 耳目舒爽SPA 采耳一次',
-            detail: '超優惠價 $160（原價另議）<br>45分鐘 · 適用於屯門／荔枝角店',
-            expiry: '有效期至 2026-12-31 · 不限本人使用<br>體驗券將於下次預約時以實體券形式發放'
+            title: 'C. 面部撥筋 10分鐘 加購券',
+            detail: '加購價 +$48（原價 $98）<br>做面部療程時加做，唔另佔預約時段 · 屯門／荔枝角店',
+            expiry: '有效期至 2027-03-31 · 不限本人使用<br>電子券將於問卷提交後 WhatsApp 直接發送到你手機（券號見上）'
         },
-        'DISCOUNT50': {
-            title: 'D. $50 折扣券',
-            detail: '下次預約任何正價療程即時使用',
-            expiry: '有效期至 2026-12-31 · 不限本人使用'
+        'REFERRAL': {
+            title: 'D. 推薦一位新朋友（雙方各免費一次）',
+            detail: '① 朋友得「眼部撥筋 10分鐘」免費券（<b>限首次光臨新客</b>，使用時核對電話）<br>② 朋友完成首次療程後，<b>你嘅推薦人券會 WhatsApp 直接發送畀你</b><br>各自預約，唔需要同步到店 · 屯門／荔枝角店',
+            expiry: '有效期至 2027-03-31 · 朋友券須於首次光臨時使用<br>朋友轉介券 WhatsApp 即時發 · 推薦人券於朋友完成首訪後再發'
         }
     };
 
